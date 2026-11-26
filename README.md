@@ -25,6 +25,6 @@ I build AI-native systems that show their work — pairing LLMs and coding agent
 
 > Models can interpret intent and do the legwork. Code enforces the rules, checks the receipts, and gates the release.
 
-See demos, case studies (`r.Factory`, `Lookout`), and contact info at **[rick-learns.dev](https://rick-learns.dev)** or connect on **[LinkedIn](https://www.linkedin.com/in/rickykcohen/)**.
+See the Lookout demo, more projects, and contact info at **[rick-learns.dev](https://rick-learns.dev)** or connect on **[LinkedIn](https://www.linkedin.com/in/rickykcohen/)**.
 
 <sub>Most of my earlier production work lives in private employer repositories, and active prototypes stay private until ready to publish; public repos here are independent projects using synthetic data.</sub>
