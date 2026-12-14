@@ -1,30 +1,29 @@
 # Hi, I'm Rick
 
-**AI-Native Software Engineer · Agents · Evals · Performance Engineering**
+**Senior Quality Engineer | SDET | AI Agent Reliability & Test Infrastructure**
 
-I build AI-native systems that show their work — pairing LLMs and coding agents with deterministic checks, verifiable outputs, and real release gates. My background is four years in senior quality engineering signing off macOS, Windows, iOS, Android, and ChromeOS releases and building diagnostic tooling across 81K+ endpoints, which shapes how I design agent harnesses today: passing a demo isn't the same as being safe to ship.
+I build automated tests for APIs, web apps, and endpoint software. At DNSFilter, I owned macOS release readiness and built an AI testing agent that cut macOS regression testing time by roughly 40%.
 
-**Recent:** #10 on the community leaderboard for Anthropic's original performance take-home (864 cycles, within 0.5% of #1, as of Dec 5, 2026). AI agents wrote the kernel; I built the grader, set the rules, and audited what they produced. ([write-up](https://rick-learns.dev/writing/864-cycles/) · [leaderboard](https://www.paradigm.xyz/puzzles/anthropic-challenge) · [toolkit](https://github.com/rick-learns/r-kernel-lab))
+I'm open to remote US roles in quality engineering, test automation, and AI agent reliability. [LinkedIn](https://www.linkedin.com/in/rickykcohen/) · [Portfolio](https://rick-learns.dev)
 
-### What I work on
+### What I've built
 
-- **Agentic systems & harnesses:** tool boundaries, human-in-the-loop approvals, structured handoffs, and code-enforced guardrails
-- **Evals & verification:** behavior evals graded from tool-call logs, held-out checks, and CI scorecards instead of vibes
-- **Performance engineering:** proving lower bounds before optimizing, then checking results in a verifier that runs separately from the code it scores
+- **Test automation** · 150+ Pytest API and integration tests and 30+ Playwright end-to-end tests. The Playwright suite stayed below a 4% flake rate in CI.
+- **Endpoint diagnostics** · A Go tool that customer IT teams deployed across 81K+ macOS endpoints.
+- **Agent evaluations** · A 54-case suite for triagewright that checks the agent's tool calls. The agent requires human approval for refunds.
 
-### Selected public projects
+### Selected projects
 
 | Project | What you'll find |
 | --- | --- |
-| [Lookout](https://rick-learns.dev/lookout/) | AI testing agent that checks whether a bug fix does what its ticket asked, not just whether tests pass. On 19 real bugs from SQLGlot, ESLint, and Prettier it passed `0` of `57` planted wrong fixes. Code is private; demo, method, and limits are public |
-| [r-kernel-lab](https://github.com/rick-learns/r-kernel-lab) | Reusable toolkit from the harness my AI agents worked in for the 864-cycle result on Anthropic's performance take-home: proves lower bounds on cycle count (each checked against a brute-force optimal solver), schedules the program, then verifies it in a separate process |
+| [OrderProof](https://github.com/rick-learns/orderproof) | Runs eight Android checkout scenarios and checks the payment ledger with SQL. It catches a duplicate charge the screen never shows. [Test results](https://github.com/rick-learns/orderproof/blob/main/docs/results.md) |
+| [Lookout](https://rick-learns.dev/lookout/) | AI testing agent that checks whether a bug fix meets the acceptance criteria in its ticket. On 19 real bugs from SQLGlot, ESLint, and Prettier it passed `0` of `57` planted wrong fixes. The demo and results are public. The code is private. |
 | [triagewright](https://github.com/rick-learns/triagewright) | Local-first AI support agent with MCP tools, RAG, code-enforced refund guardrails, and trace-based evals (`50/54` passing, `0` unsafe actions) |
+| [r-kernel-lab](https://github.com/rick-learns/r-kernel-lab) | Checks cycle count bounds against a brute-force solver, schedules the program, and verifies it in a separate process. |
 | [cyclorama-sdk](https://github.com/rick-learns/cyclorama-sdk) | Spec-first 16-bit fantasy console toolchain built and validated against 15 conformance ROMs |
 
-### How I approach AI engineering
+### Performance engineering
 
-> Models can interpret intent and do the legwork. Code enforces the rules, checks the receipts, and gates the release.
+AI agents wrote the kernel for my run at Anthropic's original performance take-home. I built the grader, set the rules, and audited the result. At 864 cycles, it ranked #10 on the community leaderboard on Dec 5, 2026, within 0.5% of #1. [Write-up](https://rick-learns.dev/writing/864-cycles/) · [Leaderboard](https://www.paradigm.xyz/puzzles/anthropic-challenge)
 
-See the Lookout demo, more projects, and contact info at **[rick-learns.dev](https://rick-learns.dev)** or connect on **[LinkedIn](https://www.linkedin.com/in/rickykcohen/)**.
-
-<sub>Most of my earlier production work lives in private employer repositories, and active prototypes stay private until ready to publish; public repos here are independent projects using synthetic data.</sub>
+<sub>These are independent projects. My production work at DNSFilter lives in private repositories.</sub>
