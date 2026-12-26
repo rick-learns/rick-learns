@@ -14,16 +14,22 @@ I'm open to remote US roles in quality engineering, test automation, and AI agen
 
 ### Selected projects
 
+**[T3 RayNeo Lens](https://github.com/rick-learns/t3-rayneo-lens) · Hands-free coding with smart glasses**
+
+I can ask my coding agent a question and read the answer on my RayNeo iO glasses with my phone still in my pocket. The Android app transcribes my voice locally with Whisper. A Node.js bridge forwards the text to T3 Code. If the connection drops, the app retries with the same request ID so the agent only gets asked once.
+
+[App screenshots and rendered HUD](https://github.com/rick-learns/t3-rayneo-lens#preview) · [Tests for interrupted conversations](https://github.com/rick-learns/t3-rayneo-lens/blob/main/app/src/test/java/com/ricklearns/neon/VoiceAssistantTest.kt)
+
 | Project | What you'll find |
 | --- | --- |
 | [OrderProof](https://github.com/rick-learns/orderproof) | Runs eight Android checkout scenarios and checks the payment ledger with SQL. It catches a duplicate charge the screen never shows. [Test results](https://github.com/rick-learns/orderproof/blob/main/docs/results.md) |
 | [Lookout](https://rick-learns.dev/lookout/) | AI testing agent that checks whether a bug fix meets the acceptance criteria in its ticket. On 19 real bugs from SQLGlot, ESLint, and Prettier it passed `0` of `57` planted wrong fixes. The demo and results are public. The code is private. |
 | [triagewright](https://github.com/rick-learns/triagewright) | Local-first AI support agent with MCP tools, RAG, code-enforced refund guardrails, and trace-based evals (`50/54` passing, `0` unsafe actions) |
-| [r-kernel-lab](https://github.com/rick-learns/r-kernel-lab) | Checks cycle count bounds against a brute-force solver, schedules the program, and verifies it in a separate process. |
-| [cyclorama-sdk](https://github.com/rick-learns/cyclorama-sdk) | Spec-first 16-bit fantasy console toolchain built and validated against 15 conformance ROMs |
 
 ### Performance engineering
 
-AI agents wrote the kernel for my run at Anthropic's original performance take-home. I built the grader, set the rules, and audited the result. At 864 cycles, it ranked #10 on the community leaderboard on Dec 5, 2026, within 0.5% of #1. [Write-up](https://rick-learns.dev/writing/864-cycles/) · [Leaderboard](https://www.paradigm.xyz/puzzles/anthropic-challenge)
+AI agents wrote the kernel for my run at Anthropic's original performance take-home. I built the grader, set the rules, and audited the result. At 864 cycles, it ranked #10 on the community leaderboard on Dec 5, 2026, within 0.5% of #1.
+
+[r-kernel-lab toolkit](https://github.com/rick-learns/r-kernel-lab) · [Write-up](https://rick-learns.dev/writing/864-cycles/) · [Leaderboard](https://www.paradigm.xyz/puzzles/anthropic-challenge)
 
 <sub>These are independent projects. My production work at DNSFilter lives in private repositories.</sub>
