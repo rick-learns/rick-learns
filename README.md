@@ -32,4 +32,3 @@ AI agents wrote the kernel for my run at Anthropic's original performance take-h
 
 [r-kernel-lab toolkit](https://github.com/rick-learns/r-kernel-lab) · [Write-up](https://rick-learns.dev/writing/864-cycles/) · [Leaderboard](https://www.paradigm.xyz/puzzles/anthropic-challenge)
 
-<sub>These are independent projects. My production work at DNSFilter lives in private repositories.</sub>
